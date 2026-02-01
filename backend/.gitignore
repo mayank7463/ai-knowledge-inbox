@@ -1,0 +1,12 @@
+# Backend dependencies
+node_modules/
+
+# Environment secrets
+.env
+
+# Database
+knowledge.db
+*.db-journal
+
+# Logs
+*.log

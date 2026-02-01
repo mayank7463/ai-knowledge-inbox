@@ -1,0 +1,7 @@
+# Frontend dependencies
+node_modules/
+
+# Build folder (Vercel creates this, don't upload it)
+build/
+dist/
+
